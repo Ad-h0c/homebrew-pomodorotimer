@@ -1,6 +1,6 @@
 cask "pomodorotimer" do
-  version "1.0.0"
-  sha256 "60d62a79860f837d2d195ef9f3e3f512dbd9527974cd619490bbbef65582db34"
+  version "1.1.0"
+  sha256 "36e8df0984c90bdc418c8af7ff9285190fa06525e5fd707d8c0a002d90f9627f"
 
   url "https://github.com/Ad-h0c/PomodoroTimer/releases/download/v#{version}/PomodoroTimer.dmg"
   name "PomodoroTimer"
